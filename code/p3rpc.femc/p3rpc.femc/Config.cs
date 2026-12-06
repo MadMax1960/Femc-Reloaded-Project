@@ -77,6 +77,8 @@ namespace p3rpc.femc.Configuration
         PerfectlyAccomplished,
         [Display(Name = "That's A Wrap!")]
         ThatsAWrap,
+        [Display(Name = "Reach For The Moon!")]
+        ReachForTheMoon,
         }
 
 
