@@ -454,6 +454,14 @@ namespace p3rpc.femc.Configuration
 
         public bool RayIsEpicNormInst { get; set; } = false;
 
+        [DisplayName("Wiping All Out (P5X arrange)")]
+        [Category("Battle Music - Normal")]
+        [Description("Enable Wiping All Out (P5X arrange) as normal battle music.\nMultiple songs can be chosen for randomization!")]
+        [Display(Order = 48)]
+        [DefaultValue(true)]
+
+        public bool p5xwiping { get; set; } = false;
+
         [DisplayName("Mass Destruction -Reload-")]
         [Category("Battle Music - Normal")]
         [Description("Enable Mass Destruction -Reload-, which is used by default for normal battle music.\nMultiple songs can be chosen for randomization!")]
