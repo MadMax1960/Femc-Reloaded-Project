@@ -29,6 +29,8 @@ namespace p3rpc.femc
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Shard", "samythecoolkid"));
             else if (configuration.ShardTrue == ShardType.Arizno)
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Shard", "Arizno"));
+            else if (configuration.ShardTrue == ShardType.p5x)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Shard", "p5x"));
             // Add other Shard conditions if needed.
         }
 	}
