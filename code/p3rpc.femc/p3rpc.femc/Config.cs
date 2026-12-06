@@ -75,6 +75,8 @@ namespace p3rpc.femc.Configuration
         SorryBoutThat,
         [Display(Name = "Perfectly accomplished!!")]
         PerfectlyAccomplished,
+        [Display(Name = "That's A Wrap!")]
+        ThatsAWrap,
         }
 
 
