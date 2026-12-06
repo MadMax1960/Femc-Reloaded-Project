@@ -57,7 +57,9 @@ namespace p3rpc.femc.Configuration
         [Display(Name = "StupidAle")]
         StupidAle,
         [Display(Name = "cielbell")]
-        cielbell
+        cielbell,
+        [Display(Name = "Lenard")]
+        Lenard
         }
 
         [DisplayName("AOA Text Options")]
