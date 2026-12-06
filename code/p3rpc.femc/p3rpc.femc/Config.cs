@@ -185,6 +185,8 @@ namespace p3rpc.femc.Configuration
         AlmondFireflies,
         [Display(Name = "P5X")]
         p5x,
+        [Display(Name = "Lenard")]
+        Lenard,
         }
 
         [DisplayName("Cutin")]
