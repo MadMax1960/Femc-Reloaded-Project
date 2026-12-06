@@ -106,6 +106,8 @@ namespace p3rpc.femc
 				unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Bustup", "Sodasorbet"));
 			else if (configuration.BustupTrue == BustupType.Kaia)
 				unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Bustup", "Kaia"));
+            else if (configuration.BustupTrue == BustupType.p5x)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Bustup", "p5x"));
         }
 	}
 }

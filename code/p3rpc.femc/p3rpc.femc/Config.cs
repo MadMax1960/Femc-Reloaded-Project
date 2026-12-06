@@ -179,6 +179,8 @@ namespace p3rpc.femc.Configuration
         Kaia,
         [Display(Name = "AlmondFireflies")]
         AlmondFireflies,
+        [Display(Name = "P5X")]
+        p5x,
         }
 
         [DisplayName("Cutin")]
