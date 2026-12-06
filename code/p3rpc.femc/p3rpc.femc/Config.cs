@@ -256,7 +256,9 @@ namespace p3rpc.femc.Configuration
         [Display(Name = "samythecoolkid")]
         samythecoolkid,
         [Display(Name = "Arizno")]
-        Arizno
+        Arizno,
+        [Display(Name = "P5X")]
+        p5x
         }
 
         [DisplayName("Party Panel")]
