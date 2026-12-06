@@ -110,6 +110,8 @@ namespace p3rpc.femc
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Bustup", "p5x"));
             else if (configuration.BustupTrue == BustupType.Lenard)
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Bustup", "Lenard"));
+            else if (configuration.BustupTrue == BustupType.oddityyasee)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "Bustup", "oddityyasee"));
         }
 	}
 }

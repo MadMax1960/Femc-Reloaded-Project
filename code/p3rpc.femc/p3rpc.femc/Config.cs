@@ -189,6 +189,8 @@ namespace p3rpc.femc.Configuration
         p5x,
         [Display(Name = "Lenard")]
         Lenard,
+        [Display(Name = "oddityyasee")]
+        oddityyasee,
         }
 
         [DisplayName("Cutin")]
