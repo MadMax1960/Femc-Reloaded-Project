@@ -35,6 +35,8 @@ namespace p3rpc.femc
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOA", "StupidAle"));
             else if (configuration.AOATrue == AOAType.cielbell)
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOA", "cielbell"));
+            else if (configuration.AOATrue == AOAType.Lenard)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOA", "Lenard"));
             // Add other AOA conditions if needed.
         }
 	}

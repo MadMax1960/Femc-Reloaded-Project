@@ -57,7 +57,9 @@ namespace p3rpc.femc.Configuration
         [Display(Name = "StupidAle")]
         StupidAle,
         [Display(Name = "cielbell")]
-        cielbell
+        cielbell,
+        [Display(Name = "Lenard")]
+        Lenard
         }
 
         [DisplayName("AOA Text Options")]
@@ -75,6 +77,10 @@ namespace p3rpc.femc.Configuration
         SorryBoutThat,
         [Display(Name = "Perfectly accomplished!!")]
         PerfectlyAccomplished,
+        [Display(Name = "That's A Wrap!")]
+        ThatsAWrap,
+        [Display(Name = "Reach For The Moon!")]
+        ReachForTheMoon,
         }
 
 
@@ -179,6 +185,12 @@ namespace p3rpc.femc.Configuration
         Kaia,
         [Display(Name = "AlmondFireflies")]
         AlmondFireflies,
+        [Display(Name = "P5X")]
+        p5x,
+        [Display(Name = "Lenard")]
+        Lenard,
+        [Display(Name = "oddityyasee")]
+        oddityyasee,
         }
 
         [DisplayName("Cutin")]
@@ -256,7 +268,9 @@ namespace p3rpc.femc.Configuration
         [Display(Name = "samythecoolkid")]
         samythecoolkid,
         [Display(Name = "Arizno")]
-        Arizno
+        Arizno,
+        [Display(Name = "P5X")]
+        p5x
         }
 
         [DisplayName("Party Panel")]
@@ -302,7 +316,9 @@ namespace p3rpc.femc.Configuration
         [Display(Name = "samythecoolkid")]
         samythecoolkid,
         [Display(Name = "Arizno")]
-        Arizno
+        Arizno,
+        [Display(Name = "P5X")]
+        p5x
         }
 
         // 3D Options
@@ -453,6 +469,14 @@ namespace p3rpc.femc.Configuration
         [DefaultValue(true)]
 
         public bool RayIsEpicNormInst { get; set; } = false;
+
+        [DisplayName("Wiping All Out (P5X arrange)")]
+        [Category("Battle Music - Normal")]
+        [Description("Enable Wiping All Out (P5X arrange) as normal battle music.\nMultiple songs can be chosen for randomization!")]
+        [Display(Order = 48)]
+        [DefaultValue(true)]
+
+        public bool p5xwiping { get; set; } = false;
 
         [DisplayName("Mass Destruction -Reload-")]
         [Category("Battle Music - Normal")]

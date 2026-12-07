@@ -141,7 +141,8 @@ namespace p3rpc.femc.Audio
                     {Path.Combine(path, "EidieK87\\link_26.cue"),_configuration.EidNom},
                     {Path.Combine(path, "RestlessArtist\\link_26.cue"),_configuration.RestlessNom},
                     {Path.Combine(path, "RayIsEpic\\link_26.cue"),_configuration.RayIsEpicNorm},
-                    {Path.Combine(path, "RayIsEpicInst\\link_26.cue"),_configuration.RayIsEpicNormInst}
+                    {Path.Combine(path, "RayIsEpicInst\\link_26.cue"),_configuration.RayIsEpicNormInst},
+                    {Path.Combine(path, "p5x\\link_26.cue"),_configuration.p5xwiping}
                 };
 				foreach (KeyValuePair<string, bool> nm in normalmusic)
 				{

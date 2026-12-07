@@ -25,6 +25,8 @@ namespace p3rpc.femc
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "LevelUp", "samythecoolkid"));
             else if (configuration.LevelUpTrue == LevelUpType.Arizno)
                 unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "LevelUp", "Arizno"));
+            else if (configuration.LevelUpTrue == LevelUpType.p5x)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "LevelUp", "p5x"));
             // Add other LevelUp conditions if needed.
         }
 	}

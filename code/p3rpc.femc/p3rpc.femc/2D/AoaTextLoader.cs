@@ -15,7 +15,11 @@ namespace p3rpc.femc
 				unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOAText", "SorryBoutThat"));
 			else if (configuration.AOAText == AOATextType.PerfectlyAccomplished)
 				unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOAText", "PerfectlyAccomplished"));
-			// Add other AOAText conditions if needed.
-		}
+            else if (configuration.AOAText == AOATextType.ThatsAWrap)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOAText", "ThatsAWrap"));
+            else if (configuration.AOAText == AOATextType.ReachForTheMoon)
+                unrealEssentials.AddFromFolder(Path.Combine(modLocation, "2d", "AOAText", "ReachForTheMoon"));
+            // Add other AOAText conditions if needed.
+        }
 	}
 }
