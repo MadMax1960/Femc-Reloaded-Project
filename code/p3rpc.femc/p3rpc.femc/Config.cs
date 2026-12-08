@@ -185,11 +185,11 @@ namespace p3rpc.femc.Configuration
         Kaia,
         [Display(Name = "AlmondFireflies")]
         AlmondFireflies,
-        [Display(Name = "P5X")]
+        [Display(Name = "P5X - Makomeri")]
         p5x,
         [Display(Name = "Lenard")]
         Lenard,
-        [Display(Name = "oddityyasee")]
+        [Display(Name = "P5X - oddityyasee/gorokiki")]
         oddityyasee,
         }
 
