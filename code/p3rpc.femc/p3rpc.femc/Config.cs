@@ -189,7 +189,7 @@ namespace p3rpc.femc.Configuration
         p5x,
         [Display(Name = "Lenard")]
         Lenard,
-        [Display(Name = "P5X - oddityyasee/gorokiki")]
+        [Display(Name = "P5X - oddityyasee/gorikori")]
         oddityyasee,
         }
 
@@ -476,7 +476,7 @@ namespace p3rpc.femc.Configuration
         [Display(Order = 48)]
         [DefaultValue(true)]
 
-        public bool p5xwiping { get; set; } = false;
+        public bool P5xwiping { get; set; } = false;
 
         [DisplayName("Mass Destruction -Reload-")]
         [Category("Battle Music - Normal")]

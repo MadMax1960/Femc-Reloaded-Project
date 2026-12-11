@@ -142,7 +142,7 @@ namespace p3rpc.femc.Audio
                     {Path.Combine(path, "RestlessArtist\\link_26.cue"),_configuration.RestlessNom},
                     {Path.Combine(path, "RayIsEpic\\link_26.cue"),_configuration.RayIsEpicNorm},
                     {Path.Combine(path, "RayIsEpicInst\\link_26.cue"),_configuration.RayIsEpicNormInst},
-                    {Path.Combine(path, "p5x\\link_26.cue"),_configuration.p5xwiping}
+                    {Path.Combine(path, "p5x\\link_26.cue"),_configuration.P5xwiping}
                 };
 				foreach (KeyValuePair<string, bool> nm in normalmusic)
 				{
