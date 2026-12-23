@@ -13,6 +13,7 @@ using Ryo.Interfaces;
 using SharedScans.Interfaces;
 using System.Diagnostics;
 using Reloaded.Hooks.ReloadedII.Interfaces;
+using riri.bpmodloader.Interfaces;
 using riri.eventframework.Interfaces;
 using UE.Toolkit.Core.Types.Unreal.Factories;
 using UE.Toolkit.Interfaces;
@@ -93,6 +94,7 @@ namespace p3rpc.femc
             var unrealState = GetDependency<IUnrealState>("UE Toolkit (IUnrealState)");
             var unrealSpawning = GetDependency<IUnrealSpawning>("UE Toolkit (IUnrealSpawning)");
             var eventFramework = GetDependency<IEventFramework>("Event Framework");
+            var bpModLoader = GetDependency<IBPModLoader>("Blueprint Mod Loader");
             _costumeApi = GetDependency<ICostumeApi>("Costume Framework");
 
 			var ryo = GetDependency<IRyoApi>("Ryo Framework");
@@ -119,7 +121,7 @@ namespace p3rpc.femc
             _context = new(
 	            baseAddress, _configuration, _logger, startupScanner, _hooks, _modLoader.GetDirectoryForModId(_modConfig.ModId), 
 	            utils, memory, sharedScans, bIsAigis, unrealMemory, unrealClasses, unrealObjects, unrealStrings,
-	            unrealFactory, unrealState, unrealSpawning, eventFramework);
+	            unrealFactory, unrealState, unrealSpawning, eventFramework, bpModLoader);
 			_modRuntime = new(_context);
 			_musicManager = new MusicManager(_modLoader, _modConfig, _configuration, ryo, _logger, _context);
             _armorData = new(_modLoader, _modConfig, _configuration, unrealObjects, unrealToolkit, _context);
@@ -295,6 +297,7 @@ namespace p3rpc.femc
 			if (_configuration.EnableItemList) _modRuntime.AddModule<ItemList>();
 			if (_configuration.EnableCommunity) _modRuntime.AddModule<Cmmu>();
 			_modRuntime.AddModule<Bitflags>();
+			_modRuntime.AddModule<CasualBag>();
 			_modRuntime.RegisterModules();
 		}
 
