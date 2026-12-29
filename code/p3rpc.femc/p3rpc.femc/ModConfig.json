@@ -215,6 +215,15 @@
             "AssetFileName": "riri.bpmodloader.zip"
           },
           "ReleaseMetadataName": "riri.bpmodloader.ReleaseMetadata.json"
+        },
+        "p3rpc.arcframework": {
+          "Config": {
+            "UserName": "Rirurin",
+            "RepositoryName": "riri.arcframework",
+            "UseReleaseTag": true,
+            "AssetFileName": "Mod.zip"
+          },
+          "ReleaseMetadataName": "p3rpc.arcframework.ReleaseMetadata.json"
         }
       }
     },
@@ -227,6 +236,7 @@
   },
   "IsUniversalMod": false,
   "ModDependencies": [
+    "p3rpc.arcframework",
     "p3rpc.eventframework",
     "p3rpc.nativetypes",
     "P3R.CostumeFramework",
