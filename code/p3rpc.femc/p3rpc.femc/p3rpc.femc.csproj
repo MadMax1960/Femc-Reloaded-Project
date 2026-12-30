@@ -48,8 +48,9 @@
     <PackageReference Include="Reloaded.Memory.SigScan.ReloadedII.Interfaces" Version="1.2.0" />
     <PackageReference Include="Reloaded.Mod.Interfaces" Version="2.4.0" ExcludeAssets="runtime" />
     <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" />
+    <PackageReference Include="riri.bpmodloader.Interfaces" Version="1.0.0" />
     <PackageReference Include="riri.eventframework.Interfaces" Version="1.2.0" />
-    <PackageReference Include="UE.Toolkit.Interfaces" Version="1.6.5" />
+    <PackageReference Include="UE.Toolkit.Interfaces" Version="1.11.1" />
     <PackageReference Include="UnrealEssentials.Interfaces" Version="1.1.0" />
   </ItemGroup>
   <ItemGroup>

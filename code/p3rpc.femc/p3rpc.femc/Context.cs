@@ -5,6 +5,7 @@ using Reloaded.Hooks.ReloadedII.Interfaces;
 using Reloaded.Memory;
 using Reloaded.Memory.SigScan.ReloadedII.Interfaces;
 using Reloaded.Mod.Interfaces;
+using riri.bpmodloader.Interfaces;
 using riri.eventframework.Interfaces;
 using SharedScans.Interfaces;
 using UE.Toolkit.Core.Types.Unreal.Factories;
@@ -20,12 +21,13 @@ namespace p3rpc.femc
         public bool bIsAigis { get; init; }
         public bool bIsSteam { get; set; }
         public IEventFramework _eventFramework;
+        public IBPModLoader _bpModLoader;
 
         public FemcContext(long baseAddress, IConfigurable config, ILogger logger, IStartupScanner startupScanner, 
             IReloadedHooks hooks, string modLocation, Utils utils, Memory memory, ISharedScans sharedScans, 
             bool _bIsAigis, IUnrealMemory toolkitMemory, IUnrealClasses toolkitClasses, IUnrealObjects toolkitObjects,
             IUnrealStrings toolkitStrings, IUnrealFactory toolkitFactory, IUnrealState toolkitState, 
-            IUnrealSpawning toolkitSpawning, IEventFramework eventFramework)
+            IUnrealSpawning toolkitSpawning, IEventFramework eventFramework, IBPModLoader bpModLoader)
             : base (baseAddress, config, logger, startupScanner, hooks, modLocation, utils, memory, sharedScans, 
                 toolkitStrings, toolkitObjects, toolkitMemory, toolkitClasses, toolkitFactory, toolkitState, toolkitSpawning) 
         {
@@ -36,6 +38,7 @@ namespace p3rpc.femc
             _toolkitClasses = toolkitClasses;
             _toolkitObjects = toolkitObjects;
             _eventFramework = eventFramework;
+            _bpModLoader = bpModLoader;
         }
 
         public override void OnConfigUpdated(IConfigurable newConfig) => _config = (Config)newConfig;

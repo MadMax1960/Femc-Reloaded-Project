@@ -207,6 +207,15 @@
           },
           "ReleaseMetadataName": "p3rpc.eventframework.ReleaseMetadata.json"
         },
+        "riri.bpmodloader": {
+          "Config": {
+            "UserName": "Rirurin",
+            "RepositoryName": "riri.bpmodloader",
+            "UseReleaseTag": true,
+            "AssetFileName": "riri.bpmodloader.zip"
+          },
+          "ReleaseMetadataName": "riri.bpmodloader.ReleaseMetadata.json"
+        },
         "p3rpc.arcframework": {
           "Config": {
             "UserName": "Rirurin",
@@ -236,11 +245,11 @@
     "p3rpc.skins.universalskeletonfix",
     "Reloaded.Memory.SigScan.ReloadedII",
     "reloaded.sharedlib.hooks",
+    "riri.bpmodloader",
     "Ryo.Reloaded",
     "SharedScans.Reloaded",
     "UE.Toolkit.Reloaded",
     "Unreal.ObjectsEmitter.Reloaded",
-    "Unreal.UE4SS.Reloaded",
     "UnrealEssentials"
   ],
   "OptionalDependencies": [],
